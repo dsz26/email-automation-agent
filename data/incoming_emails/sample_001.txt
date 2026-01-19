@@ -1,0 +1,17 @@
+Email ID: sample_001
+From: John Smith <john.smith@example.com>
+Received: 2025-01-15 10:30:00
+Subject: Request for refund - charged twice
+
+======================================================================
+
+Hi,
+
+I was charged twice for my subscription this month. I see two charges of $49 on my credit card statement from January 1st and January 5th.
+
+I only have one account and this double charge is unacceptable. Please refund the duplicate charge immediately.
+
+I've been a customer for 8 months now and this is very frustrating.
+
+John Smith
+Account: JS-12345

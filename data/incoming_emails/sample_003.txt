@@ -1,0 +1,18 @@
+Email ID: sample_003
+From: Mike Chen <mike.chen@startup.io>
+Received: 2025-01-15 14:20:00
+Subject: Feature suggestion - Dark mode
+
+======================================================================
+
+Hello,
+
+I really love your product and use it daily. One thing that would make it even better is a dark mode option.
+
+I often work late at night and the bright interface can be hard on the eyes. Many of my colleagues have mentioned the same thing.
+
+Is this something you're planning to add? When might it be available?
+
+Thanks for considering this!
+
+Mike Chen

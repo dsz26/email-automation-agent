@@ -1,0 +1,22 @@
+Email ID: sample_002
+From: Sarah Johnson <sarah.j@techcompany.com>
+Received: 2025-01-15 11:45:00
+Subject: URGENT - Cannot access dashboard
+
+======================================================================
+
+Hi Support,
+
+I cannot access my dashboard since this morning. I keep getting a 401 Unauthorized error when trying to log in.
+
+This is URGENT because I have a presentation to my board in 2 hours and I need the analytics data from your platform.
+
+I've tried:
+- Clearing my cache
+- Using a different browser
+- Resetting my password
+
+Nothing works. Please help immediately!
+
+Sarah Johnson
+VP of Marketing, TechCompany Inc.

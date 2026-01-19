@@ -1,0 +1,35 @@
+[project]
+name = "email-automation-agent"
+version = "2.0.0"
+description = "Agentic AI system for autonomous email response drafting and scheduling"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "openai==1.12.0",
+    "pydantic==2.6.1",
+    "pydantic-settings==2.1.0",
+    "streamlit==1.31.0",
+    "chromadb==0.4.22",
+    "langchain==0.1.6",
+    "langchain-openai==0.0.5",
+    "langchain-community==0.0.20",
+    "python-dotenv==1.0.1",
+    "pandas==2.2.0",
+    "email-validator==2.1.0",
+    "tiktoken==0.5.2",
+    "numpy==1.26.3",
+    "tenacity==8.2.3",
+    "httpx==0.27.0",
+    "posthog==3.5.0",
+    "aiohttp==3.13.3",
+    "langsmith==0.0.87",
+    "tqdm==4.67.1",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["agents*", "models*", "utils*", "ui*"]
+exclude = ["data*", "tests*"]

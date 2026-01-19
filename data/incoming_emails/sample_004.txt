@@ -1,0 +1,23 @@
+Email ID: sample_004
+From: Lisa Anderson <lisa.anderson@bigcorp.com>
+Received: 2025-01-15 09:00:00
+Subject: Enterprise pricing inquiry - 50 users
+
+======================================================================
+
+Hello Sales Team,
+
+We are evaluating your platform for our organization. We have approximately 50 users who would need access.
+
+Could you please provide:
+1. Enterprise pricing for 50 users
+2. Available integrations with Salesforce and Slack
+3. SOC2 compliance documentation
+4. Implementation timeline
+
+We're hoping to make a decision by the end of this month as our current contract expires February 1st.
+
+Best regards,
+Lisa Anderson
+Director of Operations
+BigCorp International
